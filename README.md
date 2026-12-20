@@ -11,9 +11,22 @@ Summary: High-performance LOESS smoothing
 
 Development: https://github.com/thisisamirv/loess-project
 
-Documentation: https://loess.readthedocs.io/
+Documentation: https://thisisamirv.github.io/loess-project/
 
 The fastest, most robust, and most feature-complete language-agnostic LOESS (Locally Estimated Scatterplot Smoothing) implementation.
+
+FastLOESS is a native implementation of LOESS (locally estimated
+scatterplot smoothing), a local-polynomial method for modeling trends in
+noisy data. Unlike one-dimensional LOWESS, LOESS supports predictors in
+multiple dimensions and polynomial degrees from 0 through 4.
+
+This recipe provides three conda packages: fastloess for Python,
+r-rfastloess for R, and libfastloess for C++. Features include robust
+reweighting, configurable kernels and distance metrics, boundary policies,
+and parallel CPU fitting. Supported bindings also provide streaming,
+online, prediction, and cross-validation workflows.
+
+See the project documentation for language-specific installation and usage.
 
 Current build status
 ====================
@@ -40,17 +53,10 @@ Current build status
         <table>
           <thead><tr><th>Variant</th><th>Status</th></tr></thead>
           <tbody><tr>
-              <td>osx_64_channel_sourcesconda-forge</td>
+              <td>osx_64</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=29223&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/fastloess-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_channel_sourcesconda-forge" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_channel_sourcesconda-forgeconda-forgelabelpython_rc</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=29223&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/fastloess-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_channel_sourcesconda-forgeconda-forgelabelpython_rc" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/fastloess-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_" alt="variant">
                 </a>
               </td>
             </tr>
@@ -162,6 +168,7 @@ mamba repoquery depends fastloess --channel conda-forge
 </details>
 
 
+
 About conda-forge
 =================
 
@@ -176,9 +183,7 @@ for each of the installable packages. Such a repository is known as a *feedstock
 A feedstock is made up of a conda recipe (the instructions on what and how to build
 the package) and the necessary configurations for automatic building using freely
 available continuous integration services. Thanks to the awesome service provided by
-[Azure](https://azure.microsoft.com/en-us/services/devops/), [GitHub](https://github.com/),
-[CircleCI](https://circleci.com/), [AppVeyor](https://www.appveyor.com/),
-[Drone](https://cloud.drone.io/welcome), and [TravisCI](https://travis-ci.com/)
+[Azure](https://azure.microsoft.com/en-us/services/devops/) and [GitHub](https://github.com/)
 it is possible to build and upload installable packages to the
 [conda-forge](https://anaconda.org/conda-forge) [anaconda.org](https://anaconda.org/)
 channel for Linux, Windows and OSX respectively.
